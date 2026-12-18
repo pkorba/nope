@@ -9,7 +9,8 @@ class NopeBot(Plugin):
     @command.new("nope", help="Remove the bot's response to your own message")
     async def nope(self, evt: MessageEvent) -> None:
         """
-        Remove the bot's response to your own message by using !nope command in reply to bot's message.
+        Remove the bot's response to your own message by using !nope command in reply to bot's
+        message.
         :param evt: message event
         """
         await evt.mark_read()
